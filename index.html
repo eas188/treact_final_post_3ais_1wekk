@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <section id="landing">
+        <nav>
+            <div class="row nav__row">
+                <div class="nav__logo">
+                <img class="logo" src="assets/logo.2c489fc453a1783cbadacf914efa3df6.svg" alt="Treact logo"><span>Treact</span>
+                </div>
+                <div class="nav__links"><a href="#quality">About</a><a href="#features">Blog</a><a href="#pricing">Pricing</a><a href="#start">Contact Us</a><a href="#steps">Login</a><a href="#start">Sign Up</a></div>
+                <button class="btn__menu" onclick="openMenu()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="btn__menu--svg">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <div class="modal">
+            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="light___StyledCloseIcon-lj69nl-14 fASujC">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal__links">
+                <a class="modal__link" href="#quality" onclick="closeMenu()">About</a>
+                <a class="modal__link" href="#features" onclick="closeMenu()">Blog</a>
+                <a class="modal__link" href="#pricing" onclick="closeMenu()">Pricing</a>
+                <a class="modal__link" href="#start" onclick="closeMenu()">Contact Us</a>
+                <a class="modal__link" href="#steps" onclick="closeMenu()">Login</a>
+                <a class="modal__link modal__link--primary" href="#start" onclick="closeMenu()">Sign Up</a>
+            </div>
+        </div>
+        <header>
+            <div class="container">
+                <div class="row">
+                    <div class="hero__text"><h1>Beautiful React Templates <span class="purple">for you.</span></h1><p>Our templates are easy to setup, understand and customize. Fully modular components with a variety of pages and components.</p><div class="email"><input type="email" placeholder="Your E-mail Address" aria-label="Email address"><button class="button">Get Started</button></div><div class="customers"><h5>OUR TRUSTED CUSTOMERS</h5><img class="customer__logos" src="assets/customers-logo-strip.680ac7c2e8ae28161d2c.webp" alt="Trusted customers"></div></div><img class="hero__img" src="assets/design-illustration-2.6da6a00b20c07c4a9b65d1870679e1b8.svg" alt="Person working at a desk">
+            </div>
+            </div>
+        </header>
+    </section>
+    <main>
+        <section id="features">
+            <div class="container">
+                <div class="row__narrow">
+                    <h4 class="purple">FEATURES</h4><h2>We Have Amazing <span class="purple">Service.</span></h2><p class="intro">Our templates come with useful features to make building your website easier.</p><div class="features"><div class="feature"><img class="feature__icon" src="assets/shield-icon.daefe14b320b14fbd9cbd18908ac93ec.svg" alt="Secure"><div><h3>Secure</h3><p>Your website is built with security in mind.</p></div></div><div class="feature"><img class="feature__icon" src="assets/support-icon.f9253ffa8cb6ffde5bbaa05eb5136375.svg" alt="24/7 Support"><div><h3>24/7 Support</h3><p>We are here to help whenever you need us.</p></div></div><div class="feature"><img class="feature__icon" src="assets/customize-icon.367468c90fd796009b97fbfba67b2c6a.svg" alt="Customizable"><div><h3>Customizable</h3><p>Change the templates to fit your own style.</p></div></div><div class="feature"><img class="feature__icon" src="assets/reliable-icon.1367510a8f0a1bec76dc425d25f92f43.svg" alt="Reliable"><div><h3>Reliable</h3><p>Templates you can depend on.</p></div></div><div class="feature"><img class="feature__icon" src="assets/fast-icon.dbb971a73d4805d2fc3bcdacdb55beba.svg" alt="Fast"><div><h3>Fast</h3><p>Get your website up and running quickly.</p></div></div><div class="feature"><img class="feature__icon" src="assets/simple-icon.673b7e1750b2a4ef32907fc164828d00.svg" alt="Easy"><div><h3>Easy</h3><p>Simple to use and easy to understand.</p></div></div></div>
+                </div>
+            </div>
+        </section>
+        <section id="quality">
+            <div class="container">
+                <div class="row">
+                    <div class="half"><h4 class="purple">QUALITY WORK</h4><h2>Designed &amp; Developed by <span class="purple">Professionals.</span></h2><p>Our templates are designed with care and built to make creating your website simple. Customize each page to suit your project.</p><button class="button">Learn More</button></div><img class="half screenshot" src="assets/hero-screenshot-1.40a097b525c2f8c9808e.webp" alt="Website preview">
+                </div>
+            </div>
+        </section>
+        <section id="steps">
+            <div class="container">
+                <div class="row">
+                    <img class="half" src="assets/hero-screenshot-2.241aac1fbc66db29d873.webp" alt="Laptop preview"><div class="half"><h4 class="purple">STEPS</h4><h2>Easy to <span class="purple">Get Started.</span></h2><div class="step"><span>01</span><div><h3>Register</h3><p>Create your account using Google or Facebook.</p></div></div><div class="step"><span>02</span><div><h3>Download</h3><p>Choose a template from the marketplace.</p></div></div><div class="step"><span>03</span><div><h3>Run</h3><p>Follow the setup instructions and customize your template.</p></div></div></div>
+                </div>
+            </div>
+        </section>
+        <section id="values">
+            <div class="container">
+                <div class="row">
+                    <div class="half"><h4 class="purple">VALUES</h4><h2>We Always Abide by Our <span class="purple">Principles.</span></h2><p>We believe in making quality website templates accessible to everyone.</p><div class="values"><div><h3>💲 Affordable</h3><p>Great templates at a fair price.</p></div><div><h3>💼 Professionalism</h3><p>Made with care by professional designers.</p></div></div><button class="button">Learn More</button></div><img class="half" src="assets/prototype-illustration.21bc4b3f612a2f257c3d361067582485.svg" alt="Design prototype">
+                </div>
+            </div>
+        </section>
+        <section id="pricing">
+            <div class="container">
+                <div class="row">
+                    <h4 class="purple">PRICING</h4><h2>Reasonable &amp; Flexible <span class="purple">Plans.</span></h2><p class="intro">Choose a plan that works for you and your business.</p><div class="plans"><div class="plan personal"><div class="plan__top"><h3>PERSONAL</h3><h2>$17.99</h2><h4>MONTHLY</h4></div><div class="plan__body"><h3>For Individuals</h3><p>30 Templates</p><p>7 Landing Pages</p><p>12 Internal Pages</p><p>Basic Assistance</p></div><div class="plan__bottom"><button class="button">BUY NOW</button></div></div><div class="plan business"><div class="plan__top"><h3>BUSINESS</h3><h2>$37.99</h2><h4>MONTHLY</h4></div><div class="plan__body"><h3>For Small Businesses</h3><p>60 Templates</p><p>15 Landing Pages</p><p>22 Internal Pages</p><p>Priority Assistance</p></div><div class="plan__bottom"><button class="button">BUY NOW</button></div></div><div class="plan enterprise"><div class="plan__top"><h3>ENTERPRISE</h3><h2>$57.99</h2><h4>MONTHLY</h4></div><div class="plan__body"><h3>For Large Companies</h3><p>90 Templates</p><p>27 Landing Pages</p><p>37 Internal Pages</p><p>Personal Assistance</p></div><div class="plan__bottom"><button class="button">BUY NOW</button></div></div></div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <div class="container">
+                <div class="row">
+                    <img class="half" src="assets/love-illustration.c759090fa833369ad6ffb6eb19cacb3e.svg" alt="Happy customers"><div class="half"><h4 class="purple">TESTIMONIALS</h4><h2>Our Clients <span class="purple">Love Us.</span></h2><p>See what our customers have to say about their experience.</p><div class="stars">★★★★★</div><h3>Amazing User Experience</h3><p>The templates are easy to work with and look great. They helped us create a website without spending too much time on design.</p><div class="person"><img class="portrait" src="assets/photo-1494790108377-be9c29b29330.webp" alt="Customer portrait"><div><h3>Charlotte Hale</h3><p>Director, Delos Inc.</p></div></div></div>
+                </div>
+            </div>
+        </section>
+        <section id="start">
+            <div class="container">
+                <div class="row">
+                    <div class="start__box"><h2>Developers all over the world are happily using Treact.</h2><div><a class="button red" href="#pricing">Get Started</a><a class="button outline" href="mailto:info@example.com">Contact Us</a></div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row footer__row">
+            <div class="footer__links"><div><h4>MAIN</h4><a href="#landing">Blog</a><a href="#landing">FAQs</a><a href="#landing">Support</a><a href="#landing">About Us</a></div><div><h4>PRODUCT</h4><a href="#landing">Log In</a><a href="#landing">Personal</a><a href="#landing">Business</a><a href="#landing">Team</a></div><div><h4>PRESS</h4><a href="#landing">Logos</a><a href="#landing">Events</a><a href="#landing">Stories</a><a href="#landing">Office</a></div><div><h4>TEAM</h4><a href="#landing">Career</a><a href="#landing">Founders</a><a href="#landing">Culture</a><a href="#landing">Onboarding</a></div><div><h4>LEGAL</h4><a href="#landing">GDPR</a><a href="#landing">Privacy Policy</a><a href="#landing">Terms of Service</a><a href="#landing">Disclaimer</a></div></div><div class="footer__bottom"><div class="footer__logo"><img class="logo" src="assets/logo-light.d9a5d1b5be5ea077b26864fdfc2e96a4.svg" alt="Treact logo"><b>Treact Inc.</b></div><p>© 2018 Treact Inc. All Rights Reserved.</p><div class="social">f &nbsp; X &nbsp; ▶</div></div>
+        </div>
+    </footer>
+</body>
+
+</html>
